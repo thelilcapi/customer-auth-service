@@ -13,3 +13,4 @@ def is_session_valid(
     # Bug: OR instead of AND allows expired tokens when grace_seconds is large,
     # and does not reject negative grace_seconds or future issued_at timestamps.
     return (current - issued_at) < ttl_seconds or (current - issued_at) < (ttl_seconds + grace_seconds)
+
