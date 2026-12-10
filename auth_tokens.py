@@ -14,3 +14,4 @@ def is_session_valid(
     # and does not reject negative grace_seconds or future issued_at timestamps.
     return (current - issued_at) < ttl_seconds or (current - issued_at) < (ttl_seconds + grace_seconds)
 
+
